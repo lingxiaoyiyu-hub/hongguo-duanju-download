@@ -17,10 +17,10 @@
 
 ## ⬇ 立即下载
 
-**[下载 果核短剧下载_v2.3.4.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases/download/v2.3.4/GuoHe_v2.3.4.exe)**
+**[下载 果核短剧下载_v2.3.5.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases/download/v2.3.5/GuoHe_v2.3.5.exe)**
 （172.4MB ｜ Windows 10/11 64 位 ｜ 免安装单文件）
 
-> 国内网络下载慢？用魔搭镜像：[果核短剧下载_v2.3.4.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases/resolve/master/%E6%9E%9C%E6%A0%B8%E7%9F%AD%E5%89%A7%E4%B8%8B%E8%BD%BD_v2.3.4.exe)
+> 国内网络下载慢？用魔搭镜像：[果核短剧下载_v2.3.5.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases/resolve/master/%E6%9E%9C%E6%A0%B8%E7%9F%AD%E5%89%A7%E4%B8%8B%E8%BD%BD_v2.3.5.exe)
 > 官网：<https://xcbot.cyou/> ｜ 魔搭发布页：<https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases>
 
 ## 🎁 免费试用
@@ -75,8 +75,8 @@ XDACDE8FBA80D12204A3
 
 ## 更新日志
 
+- **v2.3.5**（2026-11-29）：新增了新用户登录页自动填入免费试用卡，打开即可直接体验。
 - **v2.3.4**（2026-11-28）：修复了上新监控在跨零点或从上新日历切换进入时实时流漏抓的问题；修复了空扫描缓存锁死及并发过高偶发导致零点新剧显示不全的问题。
-- **v2.3.3**（2026-11-27）：修复了搜索与部分剧集详情漏拉播放量、显示播放量未公开的问题；修复了安全软件拦截导致解析组件残缺时自动自愈及选集兜底解析；新增了河马短剧列表封面与剧集详情的已下载状态标识及全选自动跳过；新增了下载设置页「修复解析组件」一键自检修复入口；优化了上新监控多路并发加载与缓存分页，大幅缩短首屏与切体裁等待。
 
 > 更早历史版本请查看 [GitHub Releases](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases)。
 

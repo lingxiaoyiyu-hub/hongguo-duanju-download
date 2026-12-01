@@ -17,10 +17,10 @@
 
 ## ⬇ 立即下载
 
-**[下载 果核短剧下载_v2.3.5.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases/download/v2.3.5/GuoHe_v2.3.5.exe)**
-（172.4MB ｜ Windows 10/11 64 位 ｜ 免安装单文件）
+**[下载 果核短剧下载_v2.3.6.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases/download/v2.3.6/GuoHe_v2.3.6.exe)**
+（172.5MB ｜ Windows 10/11 64 位 ｜ 免安装单文件）
 
-> 国内网络下载慢？用魔搭镜像：[果核短剧下载_v2.3.5.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases/resolve/master/%E6%9E%9C%E6%A0%B8%E7%9F%AD%E5%89%A7%E4%B8%8B%E8%BD%BD_v2.3.5.exe)
+> 国内网络下载慢？用魔搭镜像：[果核短剧下载_v2.3.6.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases/resolve/master/%E6%9E%9C%E6%A0%B8%E7%9F%AD%E5%89%A7%E4%B8%8B%E8%BD%BD_v2.3.6.exe)
 > 官网：<https://xcbot.cyou/> ｜ 魔搭发布页：<https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases>
 
 ## 🎁 免费试用
@@ -75,8 +75,8 @@ XDACDE8FBA80D12204A3
 
 ## 更新日志
 
+- **v2.3.6**（2026-12-01）：修复了到期弹窗停留时后台持续发心跳与本地设备标识篡改隐患；新增了独立追剧播放器，支持全屏、置顶小窗、倍速、连播与预缓存；新增了三平台统一在线观看、本地已下载秒播与「观看记录」断点续播；新增了试用进度条、到期队列续传引导与侧栏「常见问题」自助指南；更改了正式发布包启用代码混淆与字符串加密保护，提升客户端安全性。
 - **v2.3.5**（2026-11-29）：新增了新用户登录页自动填入免费试用卡，打开即可直接体验。
-- **v2.3.4**（2026-11-28）：修复了上新监控在跨零点或从上新日历切换进入时实时流漏抓的问题；修复了空扫描缓存锁死及并发过高偶发导致零点新剧显示不全的问题。
 
 > 更早历史版本请查看 [GitHub Releases](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases)。
 

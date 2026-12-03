@@ -12,9 +12,6 @@
 
 ![果核短剧下载 功能演示](assets/demo.gif)
 
-> 上面是自动循环播放的演示动图（20 秒全流程，无声）。
-> 想看**带声音的 1080p 完整视频**：[▶ 点开 demo.mp4](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/raw/main/assets/demo.mp4)
-
 ## ⬇ 立即下载
 
 **[下载 果核短剧下载_v2.3.8.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases/download/v2.3.8/GuoHe_v2.3.8.exe)**

@@ -1,5 +1,7 @@
 # 红果短剧下载器 · 果核短剧下载
 
+**简体中文** | [繁體中文](README_TW.md) | [English](README_EN.md)
+
 ![Release](https://img.shields.io/github/v/release/lingxiaoyiyu-hub/hongguo-duanju-download?label=%E7%89%88%E6%9C%AC)
 ![下载量](https://img.shields.io/github/downloads/lingxiaoyiyu-hub/hongguo-duanju-download/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F)
 ![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%2F11%20x64-0078d4)

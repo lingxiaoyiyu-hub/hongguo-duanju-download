@@ -16,10 +16,10 @@
 
 ## ⬇ 立即下载
 
-**[下载 果核短剧下载_v2.3.8.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases/download/v2.3.8/GuoHe_v2.3.8.exe)**
-（172.5MB ｜ Windows 10/11 64 位 ｜ 免安装单文件）
+**[下载 果核短剧下载_v2.3.9.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases/download/v2.3.9/GuoHe_v2.3.9.exe)**
+（172.7MB ｜ Windows 10/11 64 位 ｜ 免安装单文件）
 
-> 国内网络下载慢？用魔搭镜像：[果核短剧下载_v2.3.8.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases/resolve/master/%E6%9E%9C%E6%A0%B8%E7%9F%AD%E5%89%A7%E4%B8%8B%E8%BD%BD_v2.3.8.exe)
+> 国内网络下载慢？用魔搭镜像：[果核短剧下载_v2.3.9.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases/resolve/master/%E6%9E%9C%E6%A0%B8%E7%9F%AD%E5%89%A7%E4%B8%8B%E8%BD%BD_v2.3.9.exe)
 > 官网：<https://xcbot.cyou/> ｜ 魔搭发布页：<https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases>
 
 ## 🎁 免费试用
@@ -74,8 +74,8 @@ XDACDE8FBA80D12204A3
 
 ## 更新日志
 
+- **v2.3.9**（2026-12-09）：修复了搜索偶发拦截报错的问题，升级内置请求标识并支持云端热刷新；修复了未装 HEVC 扩展时大窗播放本地高压缩视频失败的问题，自动离线转兼容缓存；修复了公告下线后偶发残留本地缓存的问题；新增了简体中文、繁體中文与 English 三语界面及自动系统语言识别；新增了大窗播放器深色与浅色主题随主界面实时同步切换；优化了侧边栏布局，将常见问题整合至关于软件页面。
 - **v2.3.8**（2026-12-03）：修复了下载中途暂停或续传时偶发漏集、直接跳到下一部任务的问题；修复了河马短剧搜索部分新剧搜不到的问题，已切换实时搜索接口；修复了搜索、筛选、分类、榜单等页面从详情返回后跳回顶部及页码重置的问题；修复了筛选找剧「全部」体裁漏查漫剧与 AI 剧、刷新重置筛选条件的问题；新增了河马短剧支持粘贴分享链接、文案或剧集 ID 直接搜索，并加宽搜索框；优化了重新下载全集自动跳过本地已完成分集并续传已暂停分集，无需整部重下。
-- **v2.3.7**（2026-12-02）：修复了红果下载失败问题。
 
 > 更早历史版本请查看 [GitHub Releases](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases)。
 

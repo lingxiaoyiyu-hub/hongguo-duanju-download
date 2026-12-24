@@ -16,10 +16,10 @@
 
 ## ⬇ 立即下载
 
-**[下载 果核短剧下载_v2.3.14.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases/download/v2.3.14/GuoHe_v2.3.14.exe)**
-（172.8MB ｜ Windows 10/11 64 位 ｜ 免安装单文件）
+**[下载 果核短剧下载_v2.3.15.exe（GitHub Releases）](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases/download/v2.3.15/GuoHe_v2.3.15.exe)**
+（173.2MB ｜ Windows 10/11 64 位 ｜ 免安装单文件）
 
-> 国内网络下载慢？用魔搭镜像：[果核短剧下载_v2.3.14.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases/resolve/master/%E6%9E%9C%E6%A0%B8%E7%9F%AD%E5%89%A7%E4%B8%8B%E8%BD%BD_v2.3.14.exe)
+> 国内网络下载慢？用魔搭镜像：[果核短剧下载_v2.3.15.exe（ModelScope 直链不限速）](https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases/resolve/master/%E6%9E%9C%E6%A0%B8%E7%9F%AD%E5%89%A7%E4%B8%8B%E8%BD%BD_v2.3.15.exe)
 > 官网：<https://xcbot.cyou/> ｜ 魔搭发布页：<https://www.modelscope.cn/models/lingxiaoyiyu/xdown-releases>
 
 ## 🎁 免费试用
@@ -74,8 +74,8 @@ XDACDE8FBA80D12204A3
 
 ## 更新日志
 
+- **v2.3.15**（2026-12-24）：修复了红果连续下载几十集后报「设备取址额度已用尽」及大面积失败的问题；修复了今日新上线剧集点开详情加载缓慢需等十余秒的问题；新增了「下载设置」运行诊断与通道维护面板，支持一键诊断、切换设备指纹与复制报告；新增了搜索框直接输入剧目 ID 自动解析并打开下载的能力；优化了内置 V5 双擎取址通道，实现多机房零注册并发取址与百集极速解析。
 - **v2.3.14**（2026-12-22）：修复了晚高峰或直连慢时无法自动切换备用验证线路、关代理掉线的问题；修复了上新监控「新剧自动下载」漏检漫剧/AI剧与短间隔不触发的问题；新增了下载队列实时总网速显示、清除已完成任务按钮及全部完成提示音；新增了登录网络异常时的一键网络诊断工具，支持检测代理并复制结果；新增了资源搜索最近 10 条历史记录及「下载后自动转码」防误勾确认提醒；更改了上新日历、上新监控与榜单中心取消翻页，统一改为下滑自动加载；优化了筛选找剧与搜索冷启动速度，并将上新监控改为渐进秒出与定时补扫。
-- **v2.3.13**（2026-12-15）：修复了红果部分新剧与漫剧搜索不到、繁简不匹配及混入 0 集短视频的问题；修复了筛选找剧、榜单、搜索、日历与详情页发布时间加载慢及大面积未公开的问题；修复了上新监控中榜单更新条目播放量、版权、演职人员与标签显示未公开的问题；优化了下载队列右侧栏小窗口可滚动显示，并精简侧边栏「短剧助手」入口文案。
 
 > 更早历史版本请查看 [GitHub Releases](https://github.com/lingxiaoyiyu-hub/hongguo-duanju-download/releases)。
 
